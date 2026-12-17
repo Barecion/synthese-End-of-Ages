@@ -52,7 +52,8 @@ Le publique s'attend a une bouffée d'air frais d'un visual novel avec du tower 
 
 ## 3. La direction artistique (moodboard)
 
-Insérez l'image ici
+    <img width="800" height="556" alt="4aa7dde0-3495-4a88-9cc4-e05a8052dd82" src="https://github.com/user-attachments/assets/6d68c1c3-a77e-496e-a334-5e0ea97fbcfd" />
+
 
 - Style visuel (pixel art, 2D dessiné, 3D, etc.) et pourquoi il convient au jeu : ...
 - Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : ...
