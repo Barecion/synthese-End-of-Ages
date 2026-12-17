@@ -1,6 +1,6 @@
-# synthese-Final-Foresight
+# synthese-End-of-Ages
 
-# Final Foresight
+# End of Ages
 
 Phrase choc : Quand vous faites le bon choix, l'opinion des autres importe rien.
 
@@ -19,8 +19,8 @@ Ce qui est important pour ce public : Une sensation de se sentir intelligent qua
 
 | Jeu comparable | Ses forces | Ses faiblesses | Ce qui nous distingue |
 |---|---|---|---|
-| Plants vs Zombies: Battle for Neighborville | Multiplayer, système de niveau | l'histoire, la rejouabilité | Final Foresight a un récit plus riche, des conséquences plus impitoyable et des personnages qui te marquent plus aulieux que des simples plantes et zombies. |
-| Left4Dead | Rejouabilité, rythme de niveau | manque de narration, histoire basique | Final Foresight offre un monde plus ouvert et des améliorations d'armes et d'armures qui t'accrochent au jeux. |
+| Plants vs Zombies: Battle for Neighborville | Multiplayer, système de niveau | l'histoire, la rejouabilité | End of Ages a un récit plus riche, des conséquences plus impitoyable et des personnages qui te marquent plus aulieux que des simples plantes et zombies. |
+| Left4Dead | Rejouabilité, rythme de niveau | manque de narration, histoire basique | End of Ages offre un monde plus ouvert et des améliorations d'armes et d'armures qui t'accrochent au jeux. |
  
 ## 2. Le concept
 
