@@ -21,13 +21,13 @@ Ce qui est important pour ce public : Une sensation de se sentir intelligent qua
 |---|---|---|---|
 | Plants vs Zombies: Battle for Neighborville | Multiplayer, système de niveau | l'histoire, la rejouabilité | Final Foresight a un récit plus riche, des conséquences plus impitoyable et des personnages qui te marquent plus aulieux que des simples plantes et zombies. |
 | Left4Dead | Rejouabilité, rythme de niveau | manque de narration, histoire basique | Final Foresight offre un monde plus ouvert et des améliorations d'armes et d'armures qui t'accrochent au jeux. |
-
+ 
 ## 2. Le concept
 
 - Catégorie et genre : Tower Defense, Visual Novel, Third-Person Survival, Story Game
 - Plateforme(s) : Consoles, Steam
-- Le concept en une phrase (un personnage, un objectif, un obstacle) : 
-- Durée d'une partie et rejouabilité (pourquoi recommencer ?) : ...
+- Le concept en une phrase (un personnage, un objectif, un obstacle) : Choisir ton propre chemin et coéquipiers pour éventuellement gagné la guerre finale. 
+- Durée d'une partie et rejouabilité (pourquoi recommencer ?) : Le jeux dure 10 heures pour completé un chemin. 50 heures pour completé le jeux aux complet ( Faire les 3 chemins et toutes les fins possibles) .  
 
 ### Les éléments importants appliqués au projet
 
@@ -128,6 +128,4 @@ Insérez l'image ici
 
 ## 8. Sources et crédits
 
-- « Titre de l'image », par ..., [Source](lien), [Licence](lien)
-- « Titre du son », par ..., [Source](lien), [Licence](lien)
-- Contenu généré par IA : outil et version, requête utilisée : ...
+Toutes images est fait par Miguel Angel Loza Marzo (Moi) par Dessin
