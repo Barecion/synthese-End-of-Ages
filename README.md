@@ -54,6 +54,8 @@ Le publique s'attend a une bouffée d'air frais d'un visual novel avec du tower 
 
     <img width="800" height="556" alt="4aa7dde0-3495-4a88-9cc4-e05a8052dd82" src="https://github.com/user-attachments/assets/6d68c1c3-a77e-496e-a334-5e0ea97fbcfd" />
 
+<img width="2360" height="1640" alt="Image" src="https://github.com/user-attachments/assets/412ffcc8-02cb-4933-b4f2-7aab7eca6e17" />
+
 
 - Style visuel (pixel art, 2D dessiné, 3D, etc.) et pourquoi il convient au jeu : 3D avec dessins 2D pour donné une vision unique aux années 1400's.
 - Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : Rainy Medieval vibe
