@@ -36,19 +36,19 @@ Ce qui est important pour ce public : Une sensation de se sentir intelligent qua
 - **Le fun** (source de plaisir pour ce type de joueur, sans utiliser le mot fun) : Le sens d'accomplissement quand tu recrue une personne dans ton équipe ou quand tu gagne une bataille.
 - **Le flow** (comment le défi s'équilibre avec les capacités du joueur) : Des cités sont plus difficiles que d'autres et le joueur peut décidé de changer de cité dans certaines parties.
 - **Les mécaniques** :
-    - Objectif, condition de victoire, condition de défaite : Te défendre contre des attaquants, avoir battu 75% ou plus d'une armée/clan, perdre tout le monde 
-    - Mécanique cœur : ...
-    - Mécanique secondaire : ...
-- **La boucle et les phases de jeu** :
+    - Objectif, condition de victoire, condition de défaite : Te défendre contre des attaquants, avoir battu 75% ou plus d'une armée/clan, perdre tout le monde dans ton équipe. 
+    - Mécanique cœur : Mécanique de recrutement: Pour recruter une personne dans ton équipe, tu doit te prouver en le battant dans un combat. 
+    - Mécanique secondaire : Mécanique de Amélioration: tes camarades peuvent améliorer leurs outils pendant les périodes de transitions.
+- **La boucle et les phases de jeu** : 
     - Boucle (action → rétroaction → récompense) : ...
     - Phase 1 : ... (transition : ...)
     - Phase 2 : ... (transition : ...)
-- **L'agentivité** (quels choix significatifs a le joueur ?) : ...
-- **La narration** (personnage, désir, besoin, lien avec la mécanique cœur) : ...
+- **L'agentivité** (quels choix significatifs a le joueur ?) : le choix de trahir son peuple pour aller a une autre cité. Si ta choisi Wallachia, la cité la plus difficile, vers la fin ta le choix de trahir Vlad The Impaler et le combattre 1 contre 1.
+- **La narration** (personnage, désir, besoin, lien avec la mécanique cœur) :
 
 ### En quoi le concept répond aux attentes du public
 
-...
+Le publique s'attend a une bouffée d'air frais d'un visual novel avec du tower defense ce qui est très rare comme type de jeux.
 
 ## 3. La direction artistique (moodboard)
 
