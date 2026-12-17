@@ -55,16 +55,16 @@ Le publique s'attend a une bouffée d'air frais d'un visual novel avec du tower 
     <img width="800" height="556" alt="4aa7dde0-3495-4a88-9cc4-e05a8052dd82" src="https://github.com/user-attachments/assets/6d68c1c3-a77e-496e-a334-5e0ea97fbcfd" />
 
 
-- Style visuel (pixel art, 2D dessiné, 3D, etc.) et pourquoi il convient au jeu : ...
-- Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : ...
-    - Quel est le lien avec le projet? ...
-- Typographies (au moins 2 graisses, pour le titre et l'interface) : ...
-    - Quel est le lien avec le projet? ...
-- Ambiance sonore et musique : ...
+- Style visuel (pixel art, 2D dessiné, 3D, etc.) et pourquoi il convient au jeu : 3D avec dessins 2D pour donné une vision unique aux années 1400's.
+- Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : Rainy Medieval vibe
+    - Quel est le lien avec le projet? Une période plus dramatique et sérieuse
+- Typographies (au moins 2 graisses, pour le titre et l'interface) : Cinzel SemiBold 600 et Cinzel Regular 400
+    - Quel est le lien avec le projet? la typographie est inspiré par la meme période d'antiquité.
+- Ambiance sonore et musique : lute, guitar, et piano qui jouent dans les villages. 
 
 ## 4. La maquette
 
-- Croquis de l'interface (écran principal, HUD, menu) :
+- Croquis de l'interface (écran principal, HUD, menu) : 
 
 Insérez l'image ici
 
@@ -123,9 +123,9 @@ Insérez l'image ici
 
 ## 7. La conclusion
 
-- Ce qui rend le projet innovant : ...
-- Ce qui le distingue de la concurrence : ...
-- Pourquoi il pourrait attirer des contributeurs : ...
+- Ce qui rend le projet innovant : Le style artistique et la thématique sérieuse qui se fondrent ensemble.
+- Ce qui le distingue de la concurrence : Les mécaniques du jeux et les dizaines de fins possibles.
+- Pourquoi il pourrait attirer des contributeurs : Des références historiques et 
 
 ## 8. Sources et crédits
 
