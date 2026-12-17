@@ -70,7 +70,8 @@ Insérez l'image ici
 
 - Diagramme des mécaniques ou phases de jeu (phases, conditions de transition, victoire et défaite) :
 
-Insérez l'image ici
+<img width="857" height="453" alt="Screenshot 2026-12-17 033148" src="https://github.com/user-attachments/assets/d978ceff-0999-401d-b520-2145f2261ff6" />
+
 
 ## 5. Le plan de développement
 
