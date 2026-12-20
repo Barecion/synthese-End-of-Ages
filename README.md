@@ -111,15 +111,15 @@ Insérez l'image ici
 ### Les risques
 
 - Risque 1 : Surcharge des personnages (solution : mettre deux ou trois équipes qui se centrent sur eux et les gestionner meilleures.)
-- Risque 2 : ... (solution : ...)
+- Risque 2 : les nombreux personnages dans la guerre finale (solution : avoir des experts sur l'optimization)
 
 ## 6. Le plan de financement
 
 | Palier | Récompense |
 |---|---|
-| 1 | ... |
-| 2 | ... |
-| 3 | ... |
+| 1 | Kickstarter |
+| 2 | Guilde du jeux vidéo du Québec |
+| 3 | Publieurs |
 
 - Promotion de la campagne (1 stratégie) : annonces de youtube (pourquoi elle rejoint le public cible : la meilleur façon de prendre l'attention de notre démographique de 15 a 30 ans. )
 
