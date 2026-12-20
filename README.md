@@ -83,7 +83,7 @@ Insérez l'image ici
 - Tâche : un document pour le game design
 - Tâche : un prototype du premier village pour centrer le tout
 - Intervenants : Directeur et designeurs artistique, les producteurs et un programmer pour tester.
-- Livrable de fin de phase : 7,  pour chaque équipes.
+- Livrable de fin de phase : Wireframe pour les Character AI (NPC Behavior), Character Design Documents, Game Mechanics et Story Documents
 
 ### Production
 
@@ -91,27 +91,26 @@ Insérez l'image ici
 - Tâche : créer les sons, musique, et la décoration/background. 2 équipes
 - Tâche : programmation des niveaux, la progression et les mécaniques du jeux. 3 équipes
 - Intervenants : Chef Producteurs, Chef Programmeurs, Directeurs et Chef Sound Designers
-- Livrable de fin de phase : 14, deux chaques équipes.
+- Livrable de fin de phase : Sound Design Programming, Mechanics and Game Development 
 
 ### Postproduction
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
-- Intervenants : ...
-- Livrable de fin de phase : ...
-
+- Tâche : Tester le jeux pour la corrections des bogues.
+- Tâche : Optimiser les models, background, personnages, etc. et équilibrer le jeux.
+- Tâche : certifier le tout et le lancer dans des servers.
+- Intervenants : Directeurs, Programmers, Testeurs
+- Livrable de fin de phase : Balancing, Game Testing
 ### Opération
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
-- Intervenants : ...
-- Livrable (ou mesure de succès) : ...
+- Tâche : updates et corrections des petits bugs.
+- Tâche : contenu additionel ( DLC, etc)
+- Tâche : écouter ce que la communauté dit du jeux.
+- Intervenants : Programmeurs
+- Livrable (ou mesure de succès) : Immersion dans le monde
 
 ### Les risques
 
-- Risque 1 : ... (solution : ...)
+- Risque 1 : Surcharge des personnages (solution : mettre deux ou trois équipes qui se centrent sur eux et les gestionner meilleures.)
 - Risque 2 : ... (solution : ...)
 
 ## 6. Le plan de financement
