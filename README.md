@@ -127,7 +127,7 @@ Insérez l'image ici
 
 - Ce qui rend le projet innovant : Le style artistique et la thématique sérieuse qui se fondrent ensemble.
 - Ce qui le distingue de la concurrence : Les mécaniques du jeux et les dizaines de fins possibles.
-- Pourquoi il pourrait attirer des contributeurs : Des références historiques et 
+- Pourquoi il pourrait attirer des contributeurs : la liberté du jouer sois en choisissant tes propres camarades ou en choisissant ton propre chemin.
 
 ## 8. Sources et crédits
 
