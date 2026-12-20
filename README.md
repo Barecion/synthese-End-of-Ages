@@ -79,19 +79,19 @@ Insérez l'image ici
 
 ### Préproduction
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
-- Intervenants : ...
-- Livrable de fin de phase : ...
+- Tâche : Faire la direction artistique pour les backgrounds et les personnages
+- Tâche : un document pour le game design
+- Tâche : un prototype du premier village pour centrer le tout
+- Intervenants : Directeur et designeurs artistique, les producteurs et un programmer pour tester.
+- Livrable de fin de phase : 7,  pour chaque équipes.
 
 ### Production
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
-- Intervenants : ...
-- Livrable de fin de phase : ...
+- Tâche : création des plusieurs centaines de personnages. 2 équipes 
+- Tâche : créer les sons, musique, et la décoration/background. 2 équipes
+- Tâche : programmation des niveaux, la progression et les mécaniques du jeux. 3 équipes
+- Intervenants : Chef Producteurs, Chef Programmeurs, Directeurs et Chef Sound Designers
+- Livrable de fin de phase : 14, deux chaques équipes.
 
 ### Postproduction
 
@@ -122,7 +122,7 @@ Insérez l'image ici
 | 2 | ... |
 | 3 | ... |
 
-- Promotion de la campagne (1 stratégie) : ... (pourquoi elle rejoint le public cible : ...)
+- Promotion de la campagne (1 stratégie) : annonces de youtube (pourquoi elle rejoint le public cible : la meilleur façon de prendre l'attention de notre démographique de 15 a 30 ans. )
 
 ## 7. La conclusion
 
